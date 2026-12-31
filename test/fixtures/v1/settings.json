@@ -1,0 +1,56 @@
+{
+  "source": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_0818023012.html",
+  "request": {
+    "method": "GET",
+    "url": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/currency",
+    "query": {
+      "limit": "1000",
+      "offset": "0"
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "count": 2,
+        "hasMore": false,
+        "items": [
+          {
+            "links": [],
+            "id": "1"
+          },
+          {
+            "links": [],
+            "id": "2"
+          }
+        ],
+        "offset": 0,
+        "totalResults": 2
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "id": "1",
+        "name": "US Dollar",
+        "symbol": "USD",
+        "isBaseCurrency": true,
+        "isInactive": false
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "id": "2",
+        "name": "Euro",
+        "symbol": "EUR",
+        "isBaseCurrency": false,
+        "isInactive": false
+      }
+    }
+  ],
+  "settings": {
+    "defaultCurrency": "USD"
+  }
+}

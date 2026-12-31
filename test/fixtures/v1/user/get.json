@@ -1,0 +1,30 @@
+{
+  "source": "https://system.netsuite.com/help/helpcenter/en_US/APIs/REST_API_Browser/record/v1/2026.1/index.html",
+  "operation": "get",
+  "input": {
+    "id": "5"
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/employee/5",
+    "query": {}
+  },
+  "responses": [
+    {
+      "status": 200,
+      "body": {
+        "id": "5",
+        "entityId": "Ada Example",
+        "firstName": "Ada",
+        "lastName": "Example",
+        "email": "ada@seller.test",
+        "isInactive": false,
+        "dateCreated": "2026-01-05T10:00:00Z",
+        "lastModifiedDate": "2026-02-01T09:00:00Z"
+      }
+    }
+  ],
+  "expect": {
+    "ok": true
+  }
+}

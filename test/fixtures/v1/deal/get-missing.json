@@ -1,0 +1,28 @@
+{
+  "source": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_1545141500.html",
+  "operation": "get",
+  "input": {
+    "id": "999"
+  },
+  "responses": [
+    {
+      "status": 404,
+      "body": {
+        "type": "https://www.rfc-editor.org/rfc/rfc9110.html",
+        "title": "Not Found",
+        "status": 404,
+        "o:errorDetails": [
+          {
+            "detail": "The record instance does not exist. Provide a valid record instance ID.",
+            "o:errorCode": "NONEXISTENT_ID"
+          }
+        ]
+      }
+    }
+  ],
+  "expect": {
+    "ok": false,
+    "code": "not_found",
+    "retryable": false
+  }
+}

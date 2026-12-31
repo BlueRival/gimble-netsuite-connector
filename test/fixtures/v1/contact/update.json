@@ -1,0 +1,61 @@
+{
+  "source": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_1545141395.html",
+  "operation": "update",
+  "input": {
+    "id": "301",
+    "changes": {
+      "title": "Engineer"
+    },
+    "options": {
+      "clear": [
+        "organizationId"
+      ]
+    }
+  },
+  "request": {
+    "method": "PATCH",
+    "url": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/contact/301",
+    "query": {},
+    "body": {
+      "company": null,
+      "title": "Engineer"
+    }
+  },
+  "responses": [
+    {
+      "status": 204,
+      "body": ""
+    },
+    {
+      "status": 200,
+      "body": {
+        "id": "301",
+        "entityId": "Ada Example",
+        "firstName": "Ada",
+        "lastName": "Example",
+        "title": "Engineer",
+        "company": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/customer/101"
+            }
+          ],
+          "id": "101",
+          "refName": "Example Co"
+        },
+        "email": "ada@example.test",
+        "altEmail": null,
+        "phone": "+1 555 0120",
+        "mobilePhone": "+1 555 0121",
+        "isInactive": false,
+        "dateCreated": "2026-01-05T10:00:00Z",
+        "lastModifiedDate": "2026-02-01T09:00:00Z",
+        "custentity_code": "C-1"
+      }
+    }
+  ],
+  "expect": {
+    "ok": true
+  }
+}

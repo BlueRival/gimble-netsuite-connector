@@ -1,0 +1,21 @@
+{
+  "source": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_1545141395.html",
+  "operation": "delete",
+  "input": {
+    "id": "401"
+  },
+  "request": {
+    "method": "DELETE",
+    "url": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/opportunity/401",
+    "query": {}
+  },
+  "responses": [
+    {
+      "status": 204,
+      "body": ""
+    }
+  ],
+  "expect": {
+    "ok": true
+  }
+}

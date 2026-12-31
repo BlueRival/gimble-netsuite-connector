@@ -1,0 +1,173 @@
+{
+  "source": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_1545141395.html",
+  "operation": "update",
+  "input": {
+    "id": "201",
+    "changes": {
+      "title": "Buyer",
+      "leadStatus": "7"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/customer/201",
+    "query": {
+      "expandSubResources": "true"
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "body": {
+        "id": "201",
+        "entityId": "Grace Example",
+        "isPerson": true,
+        "firstName": "Grace",
+        "lastName": "Example",
+        "title": "Buyer",
+        "companyName": "Sample Co",
+        "url": "https://sample.test",
+        "email": "grace@sample.test",
+        "phone": "+1 555 0110",
+        "salesRep": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/employee/5"
+            }
+          ],
+          "id": "5",
+          "refName": "Ada Example"
+        },
+        "entityStatus": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/customerStatus/6"
+            }
+          ],
+          "id": "6",
+          "refName": "LEAD-Unqualified"
+        },
+        "isInactive": false,
+        "addressBook": {
+          "items": [
+            {
+              "defaultBilling": true,
+              "defaultShipping": false,
+              "addressBookAddress": {
+                "addr1": "1 Example Street",
+                "addr2": "Floor 2",
+                "addr3": null,
+                "city": "Example City",
+                "state": "CA",
+                "zip": "94000",
+                "country": {
+                  "id": "US",
+                  "refName": "United States"
+                }
+              }
+            }
+          ]
+        },
+        "dateCreated": "2026-01-05T10:00:00Z",
+        "lastModifiedDate": "2026-02-01T09:00:00Z",
+        "custentity_code": "L-1"
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "id": "6",
+        "name": "LEAD-Unqualified",
+        "probability": 0,
+        "stage": {
+          "id": "LEAD",
+          "refName": "Lead"
+        },
+        "isInactive": false
+      }
+    },
+    {
+      "status": 204,
+      "body": ""
+    },
+    {
+      "status": 200,
+      "body": {
+        "id": "201",
+        "entityId": "Grace Example",
+        "isPerson": true,
+        "firstName": "Grace",
+        "lastName": "Example",
+        "title": "Buyer",
+        "companyName": "Sample Co",
+        "url": "https://sample.test",
+        "email": "grace@sample.test",
+        "phone": "+1 555 0110",
+        "salesRep": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/employee/5"
+            }
+          ],
+          "id": "5",
+          "refName": "Ada Example"
+        },
+        "entityStatus": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/customerStatus/6"
+            }
+          ],
+          "id": "6",
+          "refName": "LEAD-Unqualified"
+        },
+        "isInactive": false,
+        "addressBook": {
+          "items": [
+            {
+              "defaultBilling": true,
+              "defaultShipping": false,
+              "addressBookAddress": {
+                "addr1": "1 Example Street",
+                "addr2": "Floor 2",
+                "addr3": null,
+                "city": "Example City",
+                "state": "CA",
+                "zip": "94000",
+                "country": {
+                  "id": "US",
+                  "refName": "United States"
+                }
+              }
+            }
+          ]
+        },
+        "dateCreated": "2026-01-05T10:00:00Z",
+        "lastModifiedDate": "2026-02-01T09:00:00Z",
+        "custentity_code": "L-1"
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "id": "6",
+        "name": "LEAD-Unqualified",
+        "probability": 0,
+        "stage": {
+          "id": "LEAD",
+          "refName": "Lead"
+        },
+        "isInactive": false
+      }
+    }
+  ],
+  "expect": {
+    "ok": true
+  }
+}

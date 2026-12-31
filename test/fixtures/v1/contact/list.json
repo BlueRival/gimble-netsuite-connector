@@ -1,0 +1,127 @@
+{
+  "source": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_156414087576.html",
+  "operation": "list",
+  "input": {
+    "pageSize": 2
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/contact",
+    "query": {
+      "q": "isInactive IS false",
+      "limit": "2",
+      "offset": "0"
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "count": 2,
+        "hasMore": true,
+        "items": [
+          {
+            "links": [],
+            "id": "301"
+          },
+          {
+            "links": [],
+            "id": "302"
+          }
+        ],
+        "offset": 0,
+        "totalResults": 2
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "id": "301",
+        "entityId": "Ada Example",
+        "firstName": "Ada",
+        "lastName": "Example",
+        "title": "Engineer",
+        "company": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/customer/101"
+            }
+          ],
+          "id": "101",
+          "refName": "Example Co"
+        },
+        "email": "ada@example.test",
+        "altEmail": null,
+        "phone": "+1 555 0120",
+        "mobilePhone": "+1 555 0121",
+        "isInactive": false,
+        "dateCreated": "2026-01-05T10:00:00Z",
+        "lastModifiedDate": "2026-02-01T09:00:00Z",
+        "custentity_code": "C-1"
+      }
+    },
+    {
+      "status": 404,
+      "body": {
+        "type": "https://www.rfc-editor.org/rfc/rfc9110.html",
+        "title": "Not Found",
+        "status": 404,
+        "o:errorDetails": [
+          {
+            "detail": "The record instance does not exist. Provide a valid record instance ID.",
+            "o:errorCode": "NONEXISTENT_ID"
+          }
+        ]
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "count": 1,
+        "hasMore": false,
+        "items": [
+          {
+            "links": [],
+            "id": "303"
+          }
+        ],
+        "offset": 2,
+        "totalResults": 1
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "id": "303",
+        "entityId": "Ada Example",
+        "firstName": "Ada",
+        "lastName": "Example",
+        "title": "Engineer",
+        "company": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/vendor/9"
+            }
+          ],
+          "id": "9",
+          "refName": "Example Supplier"
+        },
+        "email": "ada@example.test",
+        "altEmail": null,
+        "phone": "+1 555 0120",
+        "mobilePhone": "+1 555 0121",
+        "isInactive": false,
+        "dateCreated": "2026-01-05T10:00:00Z",
+        "lastModifiedDate": "2026-02-01T09:00:00Z",
+        "custentity_code": "C-1"
+      }
+    }
+  ],
+  "expect": {
+    "ok": true
+  }
+}

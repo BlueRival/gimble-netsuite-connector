@@ -1,0 +1,27 @@
+{
+  "source": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_162686838198.html",
+  "values": {
+    "accountId": "123456",
+    "clientId": "client-2",
+    "certificateId": "certificate-1",
+    "privateKey": "The contract test puts a key here."
+  },
+  "responses": [
+    {
+      "status": 200,
+      "body": {
+        "access_token": "access-1",
+        "expires_in": "3600",
+        "token_type": "bearer"
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "access_token": "access-2",
+        "expires_in": "3600",
+        "token_type": "bearer"
+      }
+    }
+  ]
+}

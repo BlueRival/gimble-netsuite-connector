@@ -1,0 +1,66 @@
+{
+  "source": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_1545222128.html",
+  "operation": "search",
+  "input": {
+    "field": "email",
+    "value": "Ada@example.test"
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/contact",
+    "query": {
+      "q": "(email IS \"Ada@example.test\" OR altEmail IS \"Ada@example.test\") AND isInactive IS false",
+      "limit": "50",
+      "offset": "0"
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "count": 1,
+        "hasMore": false,
+        "items": [
+          {
+            "links": [],
+            "id": "301"
+          }
+        ],
+        "offset": 0,
+        "totalResults": 1
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "id": "301",
+        "entityId": "Ada Example",
+        "firstName": "Ada",
+        "lastName": "Example",
+        "title": "Engineer",
+        "company": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/customer/101"
+            }
+          ],
+          "id": "101",
+          "refName": "Example Co"
+        },
+        "email": "ada@example.test",
+        "altEmail": null,
+        "phone": "+1 555 0120",
+        "mobilePhone": "+1 555 0121",
+        "isInactive": false,
+        "dateCreated": "2026-01-05T10:00:00Z",
+        "lastModifiedDate": "2026-02-01T09:00:00Z",
+        "custentity_code": "C-1"
+      }
+    }
+  ],
+  "expect": {
+    "ok": true
+  }
+}

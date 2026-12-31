@@ -1,0 +1,28 @@
+{
+  "source": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_161886175135.html",
+  "operation": "get",
+  "input": {
+    "id": "101"
+  },
+  "responses": [
+    {
+      "status": 403,
+      "body": {
+        "type": "https://www.rfc-editor.org/rfc/rfc9110.html",
+        "title": "Forbidden",
+        "status": 403,
+        "o:errorDetails": [
+          {
+            "detail": "Permission Violation: You need a higher level of access.",
+            "o:errorCode": "INSUFFICIENT_PERMISSION"
+          }
+        ]
+      }
+    }
+  ],
+  "expect": {
+    "ok": false,
+    "code": "permission_denied",
+    "retryable": false
+  }
+}

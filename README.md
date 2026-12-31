@@ -97,11 +97,13 @@ const netsuite = core.connector('netsuite');
 With a certificate, there is no page to visit. Keep `id` with your customer:
 
 ```js
+import { readFile } from 'node:fs/promises';
+
 const made = await netsuite.auth.certificate.create({
   accountId: '123456',
   clientId: '...',
   certificateId: '...',
-  privateKey: '-----BEGIN PRIVATE KEY-----...',
+  privateKey: await readFile('netsuite.key', 'utf8'),
 });
 if (made.ok) console.log(made.id);
 ```

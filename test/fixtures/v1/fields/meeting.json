@@ -1,0 +1,38 @@
+{
+  "source": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_1545129726.html",
+  "request": {
+    "method": "GET",
+    "url": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/metadata-catalog/calendarEvent",
+    "query": {}
+  },
+  "responses": [
+    {
+      "status": 200,
+      "body": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "title": "Internal ID",
+            "type": "string"
+          },
+          "custevent_code": {
+            "title": "Code",
+            "type": "string",
+            "x-ns-custom-field": true
+          }
+        }
+      }
+    }
+  ],
+  "definitions": [
+    {
+      "objectType": "meeting",
+      "key": "custevent_code",
+      "label": "Code",
+      "type": "text",
+      "custom": true,
+      "required": false,
+      "readOnly": false
+    }
+  ]
+}

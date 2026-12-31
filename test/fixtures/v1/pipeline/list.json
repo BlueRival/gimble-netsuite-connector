@@ -1,0 +1,120 @@
+{
+  "source": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_N1036969.html",
+  "operation": "list",
+  "input": {},
+  "request": {
+    "method": "GET",
+    "url": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/customerStatus",
+    "query": {
+      "limit": "1000",
+      "offset": "0"
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "count": 5,
+        "hasMore": false,
+        "items": [
+          {
+            "links": [],
+            "id": "6"
+          },
+          {
+            "links": [],
+            "id": "7"
+          },
+          {
+            "links": [],
+            "id": "10"
+          },
+          {
+            "links": [],
+            "id": "14"
+          },
+          {
+            "links": [],
+            "id": "13"
+          }
+        ],
+        "offset": 0,
+        "totalResults": 5
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "id": "6",
+        "name": "LEAD-Unqualified",
+        "probability": 0,
+        "stage": {
+          "id": "LEAD",
+          "refName": "Lead"
+        },
+        "isInactive": false
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "id": "7",
+        "name": "LEAD-Qualified",
+        "probability": 10,
+        "stage": {
+          "id": "LEAD",
+          "refName": "Lead"
+        },
+        "isInactive": false
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "id": "10",
+        "name": "PROSPECT-Proposal",
+        "probability": 50,
+        "stage": {
+          "id": "PROSPECT",
+          "refName": "Prospect"
+        },
+        "isInactive": false
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "id": "14",
+        "name": "PROSPECT-Closed Lost",
+        "probability": 0,
+        "stage": {
+          "id": "PROSPECT",
+          "refName": "Prospect"
+        },
+        "isInactive": false
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "id": "13",
+        "name": "CUSTOMER-Closed Won",
+        "probability": 100,
+        "stage": {
+          "id": "CUSTOMER",
+          "refName": "Customer"
+        },
+        "isInactive": false
+      }
+    }
+  ],
+  "expect": {
+    "ok": true
+  }
+}

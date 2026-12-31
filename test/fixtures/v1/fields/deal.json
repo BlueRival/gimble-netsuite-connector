@@ -1,0 +1,275 @@
+{
+  "source": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_1545129726.html",
+  "request": {
+    "method": "GET",
+    "url": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/metadata-catalog/opportunity",
+    "query": {}
+  },
+  "responses": [
+    {
+      "status": 200,
+      "body": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "title": "Internal ID",
+            "type": "string"
+          },
+          "custbody_code": {
+            "title": "Code",
+            "type": "string",
+            "x-ns-custom-field": true
+          }
+        }
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "count": 5,
+        "hasMore": false,
+        "items": [
+          {
+            "links": [],
+            "id": "6"
+          },
+          {
+            "links": [],
+            "id": "7"
+          },
+          {
+            "links": [],
+            "id": "10"
+          },
+          {
+            "links": [],
+            "id": "14"
+          },
+          {
+            "links": [],
+            "id": "13"
+          }
+        ],
+        "offset": 0,
+        "totalResults": 5
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "id": "6",
+        "name": "LEAD-Unqualified",
+        "probability": 0,
+        "stage": {
+          "id": "LEAD",
+          "refName": "Lead"
+        },
+        "isInactive": false
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "id": "7",
+        "name": "LEAD-Qualified",
+        "probability": 10,
+        "stage": {
+          "id": "LEAD",
+          "refName": "Lead"
+        },
+        "isInactive": false
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "id": "10",
+        "name": "PROSPECT-Proposal",
+        "probability": 50,
+        "stage": {
+          "id": "PROSPECT",
+          "refName": "Prospect"
+        },
+        "isInactive": false
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "id": "14",
+        "name": "PROSPECT-Closed Lost",
+        "probability": 0,
+        "stage": {
+          "id": "PROSPECT",
+          "refName": "Prospect"
+        },
+        "isInactive": false
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "id": "13",
+        "name": "CUSTOMER-Closed Won",
+        "probability": 100,
+        "stage": {
+          "id": "CUSTOMER",
+          "refName": "Customer"
+        },
+        "isInactive": false
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "count": 2,
+        "hasMore": false,
+        "items": [
+          {
+            "links": [],
+            "id": "1"
+          },
+          {
+            "links": [],
+            "id": "2"
+          }
+        ],
+        "offset": 0,
+        "totalResults": 2
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "id": "1",
+        "name": "US Dollar",
+        "symbol": "USD",
+        "isBaseCurrency": true,
+        "isInactive": false
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "id": "2",
+        "name": "Euro",
+        "symbol": "EUR",
+        "isBaseCurrency": false,
+        "isInactive": false
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "count": 1,
+        "hasMore": false,
+        "items": [
+          {
+            "links": [],
+            "id": "3"
+          }
+        ],
+        "offset": 0,
+        "totalResults": 1
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "id": "3",
+        "name": "Price",
+        "isInactive": false
+      }
+    }
+  ],
+  "definitions": [
+    {
+      "objectType": "deal",
+      "key": "entityStatus",
+      "label": "Status",
+      "type": "enum",
+      "custom": false,
+      "required": false,
+      "readOnly": false,
+      "options": [
+        {
+          "key": "10",
+          "label": "PROSPECT-Proposal",
+          "active": true,
+          "order": 0
+        },
+        {
+          "key": "13",
+          "label": "CUSTOMER-Closed Won",
+          "active": true,
+          "order": 1
+        },
+        {
+          "key": "14",
+          "label": "PROSPECT-Closed Lost",
+          "active": true,
+          "order": 2
+        }
+      ],
+      "unifiedField": "stageId"
+    },
+    {
+      "objectType": "deal",
+      "key": "currency",
+      "label": "Currency",
+      "type": "enum",
+      "custom": false,
+      "required": false,
+      "readOnly": true,
+      "options": [
+        {
+          "key": "1",
+          "label": "USD",
+          "active": true,
+          "order": 0
+        },
+        {
+          "key": "2",
+          "label": "EUR",
+          "active": true,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "objectType": "deal",
+      "key": "winLossReason",
+      "label": "Win/Loss Reason",
+      "type": "enum",
+      "custom": false,
+      "required": false,
+      "readOnly": false,
+      "options": [
+        {
+          "key": "3",
+          "label": "Price",
+          "active": true,
+          "order": 0
+        }
+      ],
+      "unifiedField": "lostReason"
+    },
+    {
+      "objectType": "deal",
+      "key": "custbody_code",
+      "label": "Code",
+      "type": "text",
+      "custom": true,
+      "required": false,
+      "readOnly": false
+    }
+  ]
+}
