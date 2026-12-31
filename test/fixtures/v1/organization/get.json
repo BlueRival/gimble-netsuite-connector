@@ -1,0 +1,148 @@
+{
+  "source": "https://system.netsuite.com/help/helpcenter/en_US/APIs/REST_API_Browser/record/v1/2026.1/index.html",
+  "operation": "get",
+  "input": {
+    "id": "101"
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/customer/101",
+    "query": {
+      "expandSubResources": "true"
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "body": {
+        "id": "101",
+        "entityId": "Example Co",
+        "companyName": "Example Co",
+        "isPerson": false,
+        "url": "https://www.example.test",
+        "comments": "Makes examples.",
+        "email": "info@example.test",
+        "altEmail": "sales@example.test",
+        "phone": "+1 555 0100",
+        "altPhone": "+1 555 0101",
+        "mobilePhone": null,
+        "fax": "+1 555 0102",
+        "parent": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/customer/100"
+            }
+          ],
+          "id": "100",
+          "refName": "Example Group"
+        },
+        "salesRep": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/employee/5"
+            }
+          ],
+          "id": "5",
+          "refName": "Ada Example"
+        },
+        "entityStatus": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/customerStatus/13"
+            }
+          ],
+          "id": "13",
+          "refName": "CUSTOMER-Closed Won"
+        },
+        "isInactive": false,
+        "addressBook": {
+          "items": [
+            {
+              "defaultBilling": true,
+              "defaultShipping": false,
+              "addressBookAddress": {
+                "addr1": "1 Example Street",
+                "addr2": "Floor 2",
+                "addr3": null,
+                "city": "Example City",
+                "state": "CA",
+                "zip": "94000",
+                "country": {
+                  "id": "US",
+                  "refName": "United States"
+                }
+              }
+            }
+          ]
+        },
+        "dateCreated": "2026-01-05T10:00:00Z",
+        "lastModifiedDate": "2026-02-01T09:00:00Z",
+        "custentity_code": "A-1",
+        "custentity_renewal": "2026-12-31",
+        "custentity_checked": "2026-02-01T09:00:00Z",
+        "custentity_seats": 25,
+        "custentity_active": true,
+        "custentity_region": {
+          "id": "1",
+          "refName": "North"
+        },
+        "subsidiary": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/subsidiary/1"
+            }
+          ],
+          "id": "1",
+          "refName": "Example Parent"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "id": "13",
+        "name": "CUSTOMER-Closed Won",
+        "probability": 100,
+        "stage": {
+          "id": "CUSTOMER",
+          "refName": "Customer"
+        },
+        "isInactive": false
+      }
+    }
+  ],
+  "expect": {
+    "ok": true,
+    "customFields": {
+      "custentity_code": {
+        "type": "text",
+        "value": "A-1"
+      },
+      "custentity_renewal": {
+        "type": "date",
+        "value": "2026-12-31"
+      },
+      "custentity_checked": {
+        "type": "datetime",
+        "value": "2026-02-01T09:00:00.000Z"
+      },
+      "custentity_seats": {
+        "type": "number",
+        "value": "25"
+      },
+      "custentity_active": {
+        "type": "boolean",
+        "value": true
+      },
+      "entityStatus": {
+        "type": "enum",
+        "value": "13"
+      }
+    }
+  }
+}

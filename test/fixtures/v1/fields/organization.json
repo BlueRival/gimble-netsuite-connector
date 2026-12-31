@@ -1,0 +1,242 @@
+{
+  "source": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_1545129726.html",
+  "request": {
+    "method": "GET",
+    "url": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/metadata-catalog/customer",
+    "query": {}
+  },
+  "responses": [
+    {
+      "status": 200,
+      "body": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "title": "Internal ID",
+            "type": "string"
+          },
+          "custentity_code": {
+            "title": "Code",
+            "type": "string",
+            "x-ns-custom-field": true
+          },
+          "custentity_renewal": {
+            "title": "Renewal",
+            "type": "string",
+            "format": "date",
+            "x-ns-custom-field": true
+          },
+          "custentity_checked": {
+            "title": "Checked",
+            "type": "string",
+            "format": "date-time",
+            "x-ns-custom-field": true
+          },
+          "custentity_seats": {
+            "title": "Seats",
+            "type": "integer",
+            "format": "int64",
+            "x-ns-custom-field": true
+          },
+          "custentity_active": {
+            "title": "Active",
+            "type": "boolean",
+            "x-ns-custom-field": true
+          },
+          "custentity_region": {
+            "title": "Region",
+            "type": "object",
+            "x-ns-custom-field": true
+          }
+        }
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "count": 5,
+        "hasMore": false,
+        "items": [
+          {
+            "links": [],
+            "id": "6"
+          },
+          {
+            "links": [],
+            "id": "7"
+          },
+          {
+            "links": [],
+            "id": "10"
+          },
+          {
+            "links": [],
+            "id": "14"
+          },
+          {
+            "links": [],
+            "id": "13"
+          }
+        ],
+        "offset": 0,
+        "totalResults": 5
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "id": "6",
+        "name": "LEAD-Unqualified",
+        "probability": 0,
+        "stage": {
+          "id": "LEAD",
+          "refName": "Lead"
+        },
+        "isInactive": false
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "id": "7",
+        "name": "LEAD-Qualified",
+        "probability": 10,
+        "stage": {
+          "id": "LEAD",
+          "refName": "Lead"
+        },
+        "isInactive": false
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "id": "10",
+        "name": "PROSPECT-Proposal",
+        "probability": 50,
+        "stage": {
+          "id": "PROSPECT",
+          "refName": "Prospect"
+        },
+        "isInactive": false
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "id": "14",
+        "name": "PROSPECT-Closed Lost",
+        "probability": 0,
+        "stage": {
+          "id": "PROSPECT",
+          "refName": "Prospect"
+        },
+        "isInactive": false
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "id": "13",
+        "name": "CUSTOMER-Closed Won",
+        "probability": 100,
+        "stage": {
+          "id": "CUSTOMER",
+          "refName": "Customer"
+        },
+        "isInactive": false
+      }
+    }
+  ],
+  "definitions": [
+    {
+      "objectType": "organization",
+      "key": "entityStatus",
+      "label": "Status",
+      "type": "enum",
+      "custom": false,
+      "required": false,
+      "readOnly": false,
+      "options": [
+        {
+          "key": "13",
+          "label": "CUSTOMER-Closed Won",
+          "active": true,
+          "order": 0
+        },
+        {
+          "key": "10",
+          "label": "PROSPECT-Proposal",
+          "active": true,
+          "order": 1
+        },
+        {
+          "key": "14",
+          "label": "PROSPECT-Closed Lost",
+          "active": true,
+          "order": 2
+        }
+      ]
+    },
+    {
+      "objectType": "organization",
+      "key": "custentity_code",
+      "label": "Code",
+      "type": "text",
+      "custom": true,
+      "required": false,
+      "readOnly": false
+    },
+    {
+      "objectType": "organization",
+      "key": "custentity_renewal",
+      "label": "Renewal",
+      "type": "date",
+      "custom": true,
+      "required": false,
+      "readOnly": false
+    },
+    {
+      "objectType": "organization",
+      "key": "custentity_checked",
+      "label": "Checked",
+      "type": "datetime",
+      "custom": true,
+      "required": false,
+      "readOnly": false
+    },
+    {
+      "objectType": "organization",
+      "key": "custentity_seats",
+      "label": "Seats",
+      "type": "number",
+      "custom": true,
+      "required": false,
+      "readOnly": false
+    },
+    {
+      "objectType": "organization",
+      "key": "custentity_active",
+      "label": "Active",
+      "type": "boolean",
+      "custom": true,
+      "required": false,
+      "readOnly": false
+    },
+    {
+      "objectType": "organization",
+      "key": "custentity_region",
+      "label": "Region",
+      "type": "unsupported",
+      "custom": true,
+      "required": false,
+      "readOnly": true
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "source": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_1545141947.html",
+  "operation": "create",
+  "input": {
+    "subject": "First call",
+    "at": "2026-03-10T00:00:00.000Z",
+    "links": [
+      {
+        "objectType": "organization",
+        "id": "101"
+      }
+    ]
+  },
+  "responses": [
+    {
+      "status": 400,
+      "body": {
+        "type": "https://www.rfc-editor.org/rfc/rfc9110.html",
+        "title": "Bad Request",
+        "status": 400,
+        "o:errorDetails": [
+          {
+            "detail": "Error while accessing a resource. Please enter value(s) for: Subsidiary.",
+            "o:errorCode": "USER_ERROR"
+          }
+        ]
+      }
+    }
+  ],
+  "expect": {
+    "ok": false,
+    "code": "validation_failed",
+    "retryable": false
+  }
+}

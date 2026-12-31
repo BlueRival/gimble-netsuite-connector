@@ -1,0 +1,166 @@
+{
+  "source": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_156414087576.html",
+  "operation": "list",
+  "input": {
+    "pageSize": 1
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/phoneCall",
+    "query": {
+      "limit": "1",
+      "offset": "0"
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "count": 1,
+        "hasMore": true,
+        "items": [
+          {
+            "links": [],
+            "id": "502"
+          }
+        ],
+        "offset": 0,
+        "totalResults": 1
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "id": "502",
+        "title": "First call",
+        "message": "Wants an offer.",
+        "assigned": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/employee/5"
+            }
+          ],
+          "id": "5",
+          "refName": "Ada Example"
+        },
+        "startDate": "2026-03-10",
+        "phone": "+1 555 0120",
+        "status": {
+          "id": "COMPLETE",
+          "refName": "Completed"
+        },
+        "company": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/customer/101"
+            }
+          ],
+          "id": "101",
+          "refName": "Example Co"
+        },
+        "contact": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/contact/301"
+            }
+          ],
+          "id": "301",
+          "refName": "Ada Example"
+        },
+        "transaction": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/opportunity/401"
+            }
+          ],
+          "id": "401",
+          "refName": "Opportunity #OPP401"
+        },
+        "createdDate": "2026-01-05T10:00:00Z",
+        "lastModifiedDate": "2026-02-01T09:00:00Z",
+        "custevent_code": "E-1"
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "count": 1,
+        "hasMore": false,
+        "items": [
+          {
+            "links": [],
+            "id": "599"
+          }
+        ],
+        "offset": 1,
+        "totalResults": 1
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "id": "599",
+        "title": "First call",
+        "message": "Wants an offer.",
+        "assigned": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/employee/5"
+            }
+          ],
+          "id": "5",
+          "refName": "Ada Example"
+        },
+        "startDate": "2026-03-10",
+        "phone": "+1 555 0120",
+        "status": {
+          "id": "COMPLETE",
+          "refName": "Completed"
+        },
+        "company": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/customer/101"
+            }
+          ],
+          "id": "101",
+          "refName": "Example Co"
+        },
+        "contact": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/contact/301"
+            }
+          ],
+          "id": "301",
+          "refName": "Ada Example"
+        },
+        "transaction": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/opportunity/401"
+            }
+          ],
+          "id": "401",
+          "refName": "Opportunity #OPP401"
+        },
+        "createdDate": "2026-01-05T10:00:00Z",
+        "lastModifiedDate": "2026-02-01T09:00:00Z",
+        "custevent_code": "E-1"
+      }
+    }
+  ],
+  "expect": {
+    "ok": true
+  }
+}

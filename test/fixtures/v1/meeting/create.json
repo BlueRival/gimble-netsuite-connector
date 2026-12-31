@@ -1,0 +1,174 @@
+{
+  "source": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_161013672126.html",
+  "operation": "create",
+  "input": {
+    "subject": "Kickoff",
+    "body": "Agenda to follow.",
+    "ownerId": "5",
+    "startAt": "2026-03-10T15:00:00.000Z",
+    "endAt": "2026-03-10T16:00:00.000Z",
+    "allDay": false,
+    "location": "Room 1",
+    "attendees": [],
+    "links": [
+      {
+        "objectType": "organization",
+        "id": "101"
+      },
+      {
+        "objectType": "contact",
+        "id": "301"
+      },
+      {
+        "objectType": "deal",
+        "id": "401"
+      }
+    ],
+    "customFields": {
+      "custevent_code": {
+        "type": "text",
+        "value": "E-1"
+      }
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/calendarEvent",
+    "query": {},
+    "body": {
+      "title": "Kickoff",
+      "message": "Agenda to follow.",
+      "startDate": "2026-03-10",
+      "startTime": "15:00",
+      "endTime": "16:00",
+      "timezone": "GMT",
+      "timedEvent": true,
+      "allDayEvent": false,
+      "location": "Room 1",
+      "status": "CONFIRMED",
+      "organizer": {
+        "id": "5"
+      },
+      "company": {
+        "id": "101"
+      },
+      "contact": {
+        "id": "301"
+      },
+      "transaction": {
+        "id": "401"
+      },
+      "custevent_code": "E-1"
+    }
+  },
+  "responses": [
+    {
+      "status": 204,
+      "headers": {
+        "location": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/calendarEvent/503"
+      },
+      "body": ""
+    },
+    {
+      "status": 200,
+      "body": {
+        "id": "503",
+        "title": "Kickoff",
+        "message": "Agenda to follow.",
+        "organizer": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/employee/5"
+            }
+          ],
+          "id": "5",
+          "refName": "Ada Example"
+        },
+        "startDate": "2026-03-10",
+        "startTime": "15:00",
+        "endTime": "16:00",
+        "timezone": "GMT",
+        "allDayEvent": false,
+        "timedEvent": true,
+        "location": "Room 1",
+        "status": {
+          "id": "CONFIRMED",
+          "refName": "Confirmed"
+        },
+        "attendee": {
+          "items": [
+            {
+              "attendee": {
+                "links": [
+                  {
+                    "rel": "self",
+                    "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/employee/5"
+                  }
+                ],
+                "id": "5",
+                "refName": "Ada Example"
+              },
+              "response": {
+                "id": "ACCEPTED",
+                "refName": "Accepted"
+              }
+            },
+            {
+              "attendee": {
+                "links": [
+                  {
+                    "rel": "self",
+                    "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/contact/301"
+                  }
+                ],
+                "id": "301",
+                "refName": "Ada Example"
+              },
+              "response": {
+                "id": "NO_RESPONSE",
+                "refName": "No Response"
+              }
+            }
+          ]
+        },
+        "company": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/customer/101"
+            }
+          ],
+          "id": "101",
+          "refName": "Example Co"
+        },
+        "contact": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/contact/301"
+            }
+          ],
+          "id": "301",
+          "refName": "Ada Example"
+        },
+        "transaction": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/opportunity/401"
+            }
+          ],
+          "id": "401",
+          "refName": "Opportunity #OPP401"
+        },
+        "createdDate": "2026-01-05T10:00:00Z",
+        "lastModifiedDate": "2026-02-01T09:00:00Z",
+        "custevent_code": "E-1"
+      }
+    }
+  ],
+  "expect": {
+    "ok": true
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "source": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_156414087576.html",
+  "operation": "list",
+  "input": {
+    "pageSize": 1
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/employee",
+    "query": {
+      "q": "isInactive IS false",
+      "limit": "1",
+      "offset": "0"
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "count": 1,
+        "hasMore": true,
+        "items": [
+          {
+            "links": [],
+            "id": "5"
+          }
+        ],
+        "offset": 0,
+        "totalResults": 1
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "id": "5",
+        "entityId": "Ada Example",
+        "firstName": "Ada",
+        "lastName": "Example",
+        "email": "ada@seller.test",
+        "isInactive": false,
+        "dateCreated": "2026-01-05T10:00:00Z",
+        "lastModifiedDate": "2026-02-01T09:00:00Z"
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "count": 1,
+        "hasMore": false,
+        "items": [
+          {
+            "links": [],
+            "id": "6"
+          }
+        ],
+        "offset": 1,
+        "totalResults": 1
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "id": "6",
+        "entityId": "Ada Example",
+        "firstName": "Ada",
+        "lastName": "Example",
+        "email": null,
+        "isInactive": false,
+        "dateCreated": "2026-01-05T10:00:00Z",
+        "lastModifiedDate": "2026-02-01T09:00:00Z"
+      }
+    }
+  ],
+  "expect": {
+    "ok": true
+  }
+}

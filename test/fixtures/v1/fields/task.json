@@ -1,0 +1,68 @@
+{
+  "source": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_1545129726.html",
+  "request": {
+    "method": "GET",
+    "url": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/metadata-catalog/task",
+    "query": {}
+  },
+  "responses": [
+    {
+      "status": 200,
+      "body": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "title": "Internal ID",
+            "type": "string"
+          },
+          "custevent_code": {
+            "title": "Code",
+            "type": "string",
+            "x-ns-custom-field": true
+          }
+        }
+      }
+    }
+  ],
+  "definitions": [
+    {
+      "objectType": "task",
+      "key": "status",
+      "label": "Status",
+      "type": "enum",
+      "custom": false,
+      "required": false,
+      "readOnly": false,
+      "options": [
+        {
+          "key": "NOTSTART",
+          "label": "Not Started",
+          "active": true,
+          "order": 0
+        },
+        {
+          "key": "PROGRESS",
+          "label": "In Progress",
+          "active": true,
+          "order": 1
+        },
+        {
+          "key": "COMPLETE",
+          "label": "Completed",
+          "active": true,
+          "order": 2
+        }
+      ],
+      "unifiedField": "taskStatus"
+    },
+    {
+      "objectType": "task",
+      "key": "custevent_code",
+      "label": "Code",
+      "type": "text",
+      "custom": true,
+      "required": false,
+      "readOnly": false
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "source": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_N1066284.html",
+  "operation": "get",
+  "input": {
+    "id": "401"
+  },
+  "responses": [
+    {
+      "status": 200,
+      "body": {
+        "id": "401",
+        "tranId": "OPP401",
+        "title": "Example deal",
+        "entity": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/customer/101"
+            }
+          ],
+          "id": "101",
+          "refName": "Example Co"
+        },
+        "projectedTotal": 1500.75,
+        "currency": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/currency/2"
+            }
+          ],
+          "id": "2",
+          "refName": "Euro"
+        },
+        "probability": 100.0,
+        "expectedCloseDate": "2026-03-31",
+        "entityStatus": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/customerStatus/13"
+            }
+          ],
+          "id": "13",
+          "refName": "CUSTOMER-Closed Won"
+        },
+        "salesRep": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/employee/5"
+            }
+          ],
+          "id": "5",
+          "refName": "Ada Example"
+        },
+        "winLossReason": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/winLossReason/3"
+            }
+          ],
+          "id": "3",
+          "refName": "Price"
+        },
+        "createdDate": "2026-01-05T10:00:00Z",
+        "lastModifiedDate": "2026-02-01T09:00:00Z",
+        "custbody_code": "D-1",
+        "closeDate": "2026-03-15"
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "id": "13",
+        "name": "CUSTOMER-Closed Won",
+        "probability": 100,
+        "stage": {
+          "id": "CUSTOMER",
+          "refName": "Customer"
+        },
+        "isInactive": false
+      }
+    }
+  ],
+  "expect": {
+    "ok": true
+  }
+}

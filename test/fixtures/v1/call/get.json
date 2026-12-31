@@ -1,0 +1,80 @@
+{
+  "source": "https://system.netsuite.com/help/helpcenter/en_US/APIs/REST_API_Browser/record/v1/2026.1/index.html",
+  "operation": "get",
+  "input": {
+    "id": "502"
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/phoneCall/502",
+    "query": {}
+  },
+  "responses": [
+    {
+      "status": 200,
+      "body": {
+        "id": "502",
+        "title": "First call",
+        "message": "Wants an offer.",
+        "assigned": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/employee/5"
+            }
+          ],
+          "id": "5",
+          "refName": "Ada Example"
+        },
+        "startDate": "2026-03-10",
+        "phone": "+1 555 0120",
+        "status": {
+          "id": "COMPLETE",
+          "refName": "Completed"
+        },
+        "company": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/customer/101"
+            }
+          ],
+          "id": "101",
+          "refName": "Example Co"
+        },
+        "contact": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/contact/301"
+            }
+          ],
+          "id": "301",
+          "refName": "Ada Example"
+        },
+        "transaction": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/opportunity/401"
+            }
+          ],
+          "id": "401",
+          "refName": "Opportunity #OPP401"
+        },
+        "createdDate": "2026-01-05T10:00:00Z",
+        "lastModifiedDate": "2026-02-01T09:00:00Z",
+        "custevent_code": "E-1"
+      }
+    }
+  ],
+  "expect": {
+    "ok": true,
+    "customFields": {
+      "custevent_code": {
+        "type": "text",
+        "value": "E-1"
+      }
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "source": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_161038772855.html",
+  "operation": "create",
+  "input": {
+    "subject": "First call",
+    "body": "Wants an offer.",
+    "ownerId": "5",
+    "at": "2026-03-10T00:00:00.000Z",
+    "phone": "+1 555 0120",
+    "links": [
+      {
+        "objectType": "organization",
+        "id": "101"
+      },
+      {
+        "objectType": "contact",
+        "id": "301"
+      },
+      {
+        "objectType": "deal",
+        "id": "401"
+      }
+    ],
+    "customFields": {
+      "custevent_code": {
+        "type": "text",
+        "value": "E-1"
+      }
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/phoneCall",
+    "query": {},
+    "body": {
+      "title": "First call",
+      "message": "Wants an offer.",
+      "startDate": "2026-03-10",
+      "phone": "+1 555 0120",
+      "status": "COMPLETE",
+      "assigned": {
+        "id": "5"
+      },
+      "company": {
+        "id": "101"
+      },
+      "contact": {
+        "id": "301"
+      },
+      "transaction": {
+        "id": "401"
+      },
+      "custevent_code": "E-1"
+    }
+  },
+  "responses": [
+    {
+      "status": 204,
+      "headers": {
+        "location": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/phoneCall/502"
+      },
+      "body": ""
+    },
+    {
+      "status": 200,
+      "body": {
+        "id": "502",
+        "title": "First call",
+        "message": "Wants an offer.",
+        "assigned": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/employee/5"
+            }
+          ],
+          "id": "5",
+          "refName": "Ada Example"
+        },
+        "startDate": "2026-03-10",
+        "phone": "+1 555 0120",
+        "status": {
+          "id": "COMPLETE",
+          "refName": "Completed"
+        },
+        "company": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/customer/101"
+            }
+          ],
+          "id": "101",
+          "refName": "Example Co"
+        },
+        "contact": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/contact/301"
+            }
+          ],
+          "id": "301",
+          "refName": "Ada Example"
+        },
+        "transaction": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/opportunity/401"
+            }
+          ],
+          "id": "401",
+          "refName": "Opportunity #OPP401"
+        },
+        "createdDate": "2026-01-05T10:00:00Z",
+        "lastModifiedDate": "2026-02-01T09:00:00Z",
+        "custevent_code": "E-1"
+      }
+    }
+  ],
+  "expect": {
+    "ok": true
+  }
+}

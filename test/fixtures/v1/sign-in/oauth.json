@@ -1,0 +1,26 @@
+{
+  "source": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_158081952044.html",
+  "returned": {
+    "code": "code-1",
+    "company": "123456"
+  },
+  "responses": [
+    {
+      "status": 200,
+      "body": {
+        "access_token": "access-1",
+        "expires_in": "3600",
+        "token_type": "bearer",
+        "refresh_token": "refresh-1"
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "access_token": "access-2",
+        "expires_in": "3600",
+        "token_type": "bearer"
+      }
+    }
+  ]
+}

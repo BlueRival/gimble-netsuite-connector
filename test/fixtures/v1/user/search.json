@@ -1,0 +1,51 @@
+{
+  "source": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_1545222128.html",
+  "operation": "search",
+  "input": {
+    "field": "email",
+    "value": "ada@seller.test"
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/employee",
+    "query": {
+      "q": "(email IS \"ada@seller.test\") AND isInactive IS false",
+      "limit": "50",
+      "offset": "0"
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "count": 1,
+        "hasMore": false,
+        "items": [
+          {
+            "links": [],
+            "id": "5"
+          }
+        ],
+        "offset": 0,
+        "totalResults": 1
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "id": "5",
+        "entityId": "Ada Example",
+        "firstName": "Ada",
+        "lastName": "Example",
+        "email": "ada@seller.test",
+        "isInactive": false,
+        "dateCreated": "2026-01-05T10:00:00Z",
+        "lastModifiedDate": "2026-02-01T09:00:00Z"
+      }
+    }
+  ],
+  "expect": {
+    "ok": true
+  }
+}

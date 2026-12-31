@@ -1,0 +1,83 @@
+{
+  "source": "https://system.netsuite.com/help/helpcenter/en_US/APIs/REST_API_Browser/record/v1/2026.1/index.html",
+  "operation": "get",
+  "input": {
+    "id": "501"
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/task/501",
+    "query": {}
+  },
+  "responses": [
+    {
+      "status": 200,
+      "body": {
+        "id": "501",
+        "title": "Send the offer",
+        "message": "With the discount.",
+        "assigned": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/employee/5"
+            }
+          ],
+          "id": "5",
+          "refName": "Ada Example"
+        },
+        "dueDate": "2026-03-10",
+        "priority": {
+          "id": "HIGH",
+          "refName": "High"
+        },
+        "status": {
+          "id": "PROGRESS",
+          "refName": "In Progress"
+        },
+        "company": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/customer/101"
+            }
+          ],
+          "id": "101",
+          "refName": "Example Co"
+        },
+        "contact": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/contact/301"
+            }
+          ],
+          "id": "301",
+          "refName": "Ada Example"
+        },
+        "transaction": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/opportunity/401"
+            }
+          ],
+          "id": "401",
+          "refName": "Opportunity #OPP401"
+        },
+        "createdDate": "2026-01-05T10:00:00Z",
+        "lastModifiedDate": "2026-02-01T09:00:00Z",
+        "custevent_code": "E-1"
+      }
+    }
+  ],
+  "expect": {
+    "ok": true,
+    "customFields": {
+      "custevent_code": {
+        "type": "text",
+        "value": "E-1"
+      }
+    }
+  }
+}

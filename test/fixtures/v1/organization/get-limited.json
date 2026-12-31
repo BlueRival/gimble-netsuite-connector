@@ -1,0 +1,129 @@
+{
+  "source": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_1540395479.html",
+  "operation": "get",
+  "input": {
+    "id": "101"
+  },
+  "responses": [
+    {
+      "status": 429,
+      "body": {
+        "type": "https://www.rfc-editor.org/rfc/rfc9110.html",
+        "title": "Too Many Requests",
+        "status": 429,
+        "o:errorDetails": [
+          {
+            "detail": "Concurrent request limit exceeded. Request blocked.",
+            "o:errorCode": "CONCURRENCY_LIMIT_EXCEEDED"
+          }
+        ]
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "id": "101",
+        "entityId": "Example Co",
+        "companyName": "Example Co",
+        "isPerson": false,
+        "url": "https://www.example.test",
+        "comments": "Makes examples.",
+        "email": "info@example.test",
+        "altEmail": "sales@example.test",
+        "phone": "+1 555 0100",
+        "altPhone": "+1 555 0101",
+        "mobilePhone": null,
+        "fax": "+1 555 0102",
+        "parent": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/customer/100"
+            }
+          ],
+          "id": "100",
+          "refName": "Example Group"
+        },
+        "salesRep": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/employee/5"
+            }
+          ],
+          "id": "5",
+          "refName": "Ada Example"
+        },
+        "entityStatus": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/customerStatus/13"
+            }
+          ],
+          "id": "13",
+          "refName": "CUSTOMER-Closed Won"
+        },
+        "isInactive": false,
+        "addressBook": {
+          "items": [
+            {
+              "defaultBilling": true,
+              "defaultShipping": false,
+              "addressBookAddress": {
+                "addr1": "1 Example Street",
+                "addr2": "Floor 2",
+                "addr3": null,
+                "city": "Example City",
+                "state": "CA",
+                "zip": "94000",
+                "country": {
+                  "id": "US",
+                  "refName": "United States"
+                }
+              }
+            }
+          ]
+        },
+        "dateCreated": "2026-01-05T10:00:00Z",
+        "lastModifiedDate": "2026-02-01T09:00:00Z",
+        "custentity_code": "A-1",
+        "custentity_renewal": "2026-12-31",
+        "custentity_checked": "2026-02-01T09:00:00Z",
+        "custentity_seats": 25,
+        "custentity_active": true,
+        "custentity_region": {
+          "id": "1",
+          "refName": "North"
+        },
+        "subsidiary": {
+          "links": [
+            {
+              "rel": "self",
+              "href": "https://123456.suitetalk.api.netsuite.com/services/rest/record/v1/subsidiary/1"
+            }
+          ],
+          "id": "1",
+          "refName": "Example Parent"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "body": {
+        "links": [],
+        "id": "13",
+        "name": "CUSTOMER-Closed Won",
+        "probability": 100,
+        "stage": {
+          "id": "CUSTOMER",
+          "refName": "Customer"
+        },
+        "isInactive": false
+      }
+    }
+  ],
+  "expect": {
+    "ok": true
+  }
+}
